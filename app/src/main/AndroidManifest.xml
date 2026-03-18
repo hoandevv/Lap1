@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Lab1">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".Bai1Activity" android:exported="false" />
+        <activity android:name=".Bai2Activity" android:exported="false" />
+        <activity android:name=".Bai3Activity" android:exported="false" />
+        <activity android:name=".Bai4Activity" android:exported="false" />
+        <activity android:name=".Bai5Activity" android:exported="false" />
+        <activity android:name=".Bai6Activity" android:exported="false" />
+
+
+        <activity android:name=".Bai7_1.Bai7_1Activity" android:exported="false" />
+        <activity android:name=".Bai7_1.KetQuaActivity" android:exported="false" />
+
+
+        <activity android:name=".Bai7_2.Bai7_2Activity" android:exported="false" />
+        <activity android:name=".Bai7_2.KetQuaActivity" android:exported="false" />
+
+
+        <activity android:name=".Bai8.Bai8Activity" android:exported="false" />
+        <activity android:name=".Bai8.DanhSachActivity" android:exported="false" />
+
+
+        <activity android:name=".Bai8_1.Bai8_1Activity" android:exported="false" />
+        <activity android:name=".Bai8_1.DanhSachActivity" android:exported="false" />
+
+        <activity android:name=".Bai8_2.Bai8_2Activity" android:exported="false" />
+        <activity android:name=".Bai8_2.DanhSachActivity" android:exported="false" />
+
+        <activity android:name=".Bai9.Bai9Activity" android:exported="false" />
+        <activity android:name=".Bai9.HienThiActivity" android:exported="false" />
+
+
+    </application>
+
+</manifest>
